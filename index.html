@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LED Makerfaire</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.95);
+            margin-top: 20px;
+            margin-bottom: 20px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        header {
+            text-align: center;
+            padding: 30px 0;
+            background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+            color: white;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        .subtitle {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        nav {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        nav a {
+            display: inline-block;
+            padding: 12px 25px;
+            margin: 0 10px;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            transition: transform 0.3s ease;
+        }
+        
+        nav a:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .content-section {
+            margin-bottom: 40px;
+            padding: 25px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        h2 {
+            color: #667eea;
+            font-size: 2.2em;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #4ecdc4;
+            padding-bottom: 10px;
+        }
+        
+        h3 {
+            color: #764ba2;
+            font-size: 1.5em;
+            margin: 20px 0 15px 0;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            font-size: 1.1em;
+            text-align: justify;
+        }
+        
+        .image-section {
+            margin: 30px 0;
+            text-align: center;
+            padding: 20px;
+        }
+        
+        .image-placeholder {
+            width: 100%;
+            max-width: 600px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 15px auto;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        
+        .image-caption {
+            font-style: italic;
+            color: #666;
+            font-size: 0.9em;
+        }
+        
+        .highlight-box {
+            background: linear-gradient(45deg, #ffecd2, #fcb69f);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border-left: 5px solid #ff6b6b;
+        }
+        
+        ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+            font-size: 1.1em;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #333;
+            color: white;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Panels LED!</h1>
+         <p class="subtitle">EBAY LED Panel</p>
+        </header>
+        
+        <nav>
+            <a href="index.html">Page 1</a>
+            <a href="page2.html">Page 2</a>
+        </nav>
+        
+        <div class="content-section">
+            <h2>First Part</h2>
+            <p>The first three images are what Daniel and I started, but mostly Daniel soldered all of them into strands of 10, 
+                but at time he didn't know not to do that because we don't have the power to sustain that with 9 or 12 volt
+                batteries. Also Daniel did make the cardboard LED panel and glued on the breadboard with the glue gun.</p>
+            <p>I heat shrinked the wires together for the yellow and green strans and also heat shrinked the positive to negative 
+                wiring for each soldered piece so they don't short out.
+            </p>
+            
+            <div class="image-section">
+                <div class="image-placeholder">
+                    <img src="Art_106_LED_Makerfaire_03.JPEG" alt="Jerry Photo" style="max-width: 300px; height: auto; border-radius: 15px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);">
+                    <img src="Art_106_LED_Makerfaire_08.JPEG" alt="Jerry Photo" style="max-width: 300px; height: auto; border-radius: 15px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);">
+                    <img src="Art_106_LED_Makerfaire_09.JPEG" alt="Jerry Photo" style="max-width: 300px; height: auto; border-radius: 15px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);">
+                </div>
+            </div>
+        </div>
+        
+        <div class="content-section">
+            <h2>Second Part</h2>
+            <p>For the next four images these are the clamps we would have used on the Wire Wall.</p>
+            <p>I mostly soldered everything and heat shrinked the wires and got the copper tape on the clamps, 
+                and lastly get the zip ties to keep it all together. Daniel did solder two ends where it had 
+                multi-wires soldered to a single wire.</p>
+            
+            <div class="image-section">
+                <div class="image-placeholder">
+                    <img src="Art_106_LED_Makerfaire_04.JPEG" alt="Jerry Photo" style="max-width: 300px; height: auto; border-radius: 15px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);">
+                    <img src="Art_106_LED_Makerfaire_05.JPEG" alt="Jerry Photo" style="max-width: 300px; height: auto; border-radius: 15px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);">
+                    <img src="Art_106_LED_Makerfaire_06.JPEG" alt="Jerry Photo" style="max-width: 300px; height: auto; border-radius: 15px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);">
+                    <img src="Art_106_LED_Makerfaire_07.JPEG" alt="Jerry Photo" style="max-width: 300px; height: auto; border-radius: 15px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);">
+                </div>
+            </div>
+        </div>
+        <p>By Joseph Trujillo and Daniel Sanchez, and Ronald Cao</p>
+        
+        <footer>
+            <p>More images of the Ebay LED panel on <a href="page2.html" style="color: #4ecdc4;">Page 2</a></p>
+        </footer>
+    </div>
+</body>
+</html>
